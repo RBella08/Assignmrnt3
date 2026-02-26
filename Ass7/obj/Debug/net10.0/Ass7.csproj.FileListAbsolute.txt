@@ -1,0 +1,14 @@
+C:\Users\HP\Desktop\NewAss\Ass7\bin\Debug\net10.0\Ass7.exe
+C:\Users\HP\Desktop\NewAss\Ass7\bin\Debug\net10.0\Ass7.deps.json
+C:\Users\HP\Desktop\NewAss\Ass7\bin\Debug\net10.0\Ass7.runtimeconfig.json
+C:\Users\HP\Desktop\NewAss\Ass7\bin\Debug\net10.0\Ass7.dll
+C:\Users\HP\Desktop\NewAss\Ass7\bin\Debug\net10.0\Ass7.pdb
+C:\Users\HP\Desktop\NewAss\Ass7\obj\Debug\net10.0\Ass7.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\NewAss\Ass7\obj\Debug\net10.0\Ass7.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\NewAss\Ass7\obj\Debug\net10.0\Ass7.AssemblyInfo.cs
+C:\Users\HP\Desktop\NewAss\Ass7\obj\Debug\net10.0\Ass7.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\NewAss\Ass7\obj\Debug\net10.0\Ass7.dll
+C:\Users\HP\Desktop\NewAss\Ass7\obj\Debug\net10.0\refint\Ass7.dll
+C:\Users\HP\Desktop\NewAss\Ass7\obj\Debug\net10.0\Ass7.pdb
+C:\Users\HP\Desktop\NewAss\Ass7\obj\Debug\net10.0\Ass7.genruntimeconfig.cache
+C:\Users\HP\Desktop\NewAss\Ass7\obj\Debug\net10.0\ref\Ass7.dll

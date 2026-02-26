@@ -1,0 +1,14 @@
+C:\Users\HP\Desktop\NewAss\Ass18\bin\Debug\net10.0\Ass18.exe
+C:\Users\HP\Desktop\NewAss\Ass18\bin\Debug\net10.0\Ass18.deps.json
+C:\Users\HP\Desktop\NewAss\Ass18\bin\Debug\net10.0\Ass18.runtimeconfig.json
+C:\Users\HP\Desktop\NewAss\Ass18\bin\Debug\net10.0\Ass18.dll
+C:\Users\HP\Desktop\NewAss\Ass18\bin\Debug\net10.0\Ass18.pdb
+C:\Users\HP\Desktop\NewAss\Ass18\obj\Debug\net10.0\Ass18.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\NewAss\Ass18\obj\Debug\net10.0\Ass18.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\NewAss\Ass18\obj\Debug\net10.0\Ass18.AssemblyInfo.cs
+C:\Users\HP\Desktop\NewAss\Ass18\obj\Debug\net10.0\Ass18.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\NewAss\Ass18\obj\Debug\net10.0\Ass18.dll
+C:\Users\HP\Desktop\NewAss\Ass18\obj\Debug\net10.0\refint\Ass18.dll
+C:\Users\HP\Desktop\NewAss\Ass18\obj\Debug\net10.0\Ass18.pdb
+C:\Users\HP\Desktop\NewAss\Ass18\obj\Debug\net10.0\Ass18.genruntimeconfig.cache
+C:\Users\HP\Desktop\NewAss\Ass18\obj\Debug\net10.0\ref\Ass18.dll

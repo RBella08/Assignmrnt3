@@ -1,0 +1,14 @@
+C:\Users\HP\Desktop\NewAss\Ass3\bin\Debug\net10.0\Ass3.exe
+C:\Users\HP\Desktop\NewAss\Ass3\bin\Debug\net10.0\Ass3.deps.json
+C:\Users\HP\Desktop\NewAss\Ass3\bin\Debug\net10.0\Ass3.runtimeconfig.json
+C:\Users\HP\Desktop\NewAss\Ass3\bin\Debug\net10.0\Ass3.dll
+C:\Users\HP\Desktop\NewAss\Ass3\bin\Debug\net10.0\Ass3.pdb
+C:\Users\HP\Desktop\NewAss\Ass3\obj\Debug\net10.0\Ass3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Desktop\NewAss\Ass3\obj\Debug\net10.0\Ass3.AssemblyInfoInputs.cache
+C:\Users\HP\Desktop\NewAss\Ass3\obj\Debug\net10.0\Ass3.AssemblyInfo.cs
+C:\Users\HP\Desktop\NewAss\Ass3\obj\Debug\net10.0\Ass3.csproj.CoreCompileInputs.cache
+C:\Users\HP\Desktop\NewAss\Ass3\obj\Debug\net10.0\Ass3.dll
+C:\Users\HP\Desktop\NewAss\Ass3\obj\Debug\net10.0\refint\Ass3.dll
+C:\Users\HP\Desktop\NewAss\Ass3\obj\Debug\net10.0\Ass3.pdb
+C:\Users\HP\Desktop\NewAss\Ass3\obj\Debug\net10.0\Ass3.genruntimeconfig.cache
+C:\Users\HP\Desktop\NewAss\Ass3\obj\Debug\net10.0\ref\Ass3.dll
